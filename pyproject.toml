@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "infraaudit"
+version = "1.0.0"
+description = "Find the network-infrastructure weaknesses that hand over a switch or the default gateway: Cisco Smart Install left on (TCP 4786), device configurations readable over TFTP, and HSRP / VRRP groups protected by nothing or by a plain-text key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "cisco", "smart-install", "tftp", "hsrp", "vrrp", "network-devices"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/InfraAudit"
+Issues = "https://github.com/BegdeBekir/InfraAudit/issues"
+
+[project.scripts]
+infraaudit = "infraaudit.cli:main"
+
+[tool.setuptools]
+packages = ["infraaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
