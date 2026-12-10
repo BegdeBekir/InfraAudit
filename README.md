@@ -4,6 +4,10 @@
 
 **Find the network-infrastructure weaknesses that hand over a switch or the default gateway: Cisco Smart Install left on (TCP 4786), device configurations readable over TFTP, and HSRP / VRRP groups protected by nothing or by a plain-text key.**
 
+![InfraAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 Three classic findings on the network itself, each proven without touching the device's configuration:
 
 * **Cisco Smart Install** — the switch-side zero-touch protocol has no authentication; a client listening on TCP
